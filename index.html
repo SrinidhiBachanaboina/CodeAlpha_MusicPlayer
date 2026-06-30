@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Left Playlist Section -->
+        <aside class="playlist-section">
+
+            <div class="logo">
+                <h1>🎵 Music Hub</h1>
+            </div>
+
+            <div class="playlist-list">
+
+                <div class="playlist active" data-playlist="love">
+                    ❤️ Love Songs
+                </div>
+
+                <div class="playlist" data-playlist="study">
+                    📚 Study Music
+                </div>
+
+                <div class="playlist" data-playlist="action">
+                    ⚔️ Action Songs
+                </div>
+
+                <div class="playlist" data-playlist="devotional">
+                    🙏 Devotional
+                </div>
+
+                <div class="playlist" data-playlist="english">
+                    🎧 English Hits
+                </div>
+
+                <div class="playlist" data-playlist="workout">
+                    🏋️ Workout
+                </div>
+
+                <div class="playlist" data-playlist="lofi">
+                    🌙 LoFi
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- Right Music Section -->
+        <main class="music-section">
+
+            <!-- Playlist Header -->
+            <div class="playlist-header">
+
+                <div>
+                    <h2 id="playlist-title">
+                        Love Songs
+                    </h2>
+
+                    <p id="playlist-info">
+                        Select a playlist to view songs
+                    </p>
+                </div>
+
+                <button id="play-all-btn">
+                    ▶ Play All
+                </button>
+
+            </div>
+
+            <!-- Songs Will Be Loaded Here -->
+            <div class="song-list" id="songList">
+
+                <!-- JavaScript will create songs here -->
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- Bottom Player -->
+    <footer class="player">
+
+        <!-- Current Song Details -->
+        <div class="current-song">
+
+            <img
+                src="images/AlbumCover.png"
+                alt="Album Cover"
+                id="cover-image"
+                class="cover"
+            >
+
+            <div class="song-details">
+
+                <h3 id="current-title">
+                    No Song Playing
+                </h3>
+
+                <p id="current-artist">
+                    Select a song
+                </p>
+
+                <small id="current-playlist">
+                    Playlist
+                </small>
+
+            </div>
+
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+
+            <button id="prev-btn">
+                ⏮
+            </button>
+
+            <button id="play-btn">
+                ▶
+            </button>
+
+            <button id="next-btn">
+                ⏭
+            </button>
+
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+
+            <span id="current-time">
+                0:00
+            </span>
+
+            <input
+                type="range"
+                id="progress-bar"
+                min="0"
+                max="100"
+                value="0"
+            >
+
+            <span id="duration">
+                0:00
+            </span>
+
+        </div>
+
+        <!-- Volume -->
+        <div class="volume-section">
+
+            <span>🔊</span>
+
+            <input
+                type="range"
+                id="volume-slider"
+                min="0"
+                max="100"
+                value="100"
+            >
+
+        </div>
+
+    </footer>
+
+    <!-- Audio Element -->
+    <audio id="audio"></audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
